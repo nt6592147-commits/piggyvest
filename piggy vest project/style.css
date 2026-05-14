@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5;
+}
+.navbar{
+    width: 100%;
+    padding: 20px ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0,0.05);
+}
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0c1825;
+    font-size: 30px;
+    font-weight: bold;
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+.nav-links li{
+    position: relative;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #0c1825;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-links a:hover{
+    color: #0d60d8;
+}
+.dropdown-menu{
+    position: absolute;
+    top: 40px;
+    left: 0;
+    background: white;
+    width: 220px;
+    border-radius: 12px;
+    padding: 15px 0;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: 0.3s;
+    z-index: 1000;
+}
+.dropdown-menu a{
+    display: block;
+    padding: 12px 20px;
+    color: #333;
+    font-size: 15px;
+}
+.dropdown-menu a:hover{
+    background: #f5f7fa;
+    color: #0d60d8;
+}
+.nav-links li:hover .dropdown-menu{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+@media (max-width:900px){
+    .navbar{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .nav-links{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+}
+.nav-buttons{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.sign-in{
+    padding: 14px 28px;
+    border: 1px solid #0c1825;
+    background: transparent;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.sign-in:hover{
+    background: #f5f5f5;
+}
+.create-account{
+    padding: 14px 28px;
+    border: none;
+    background: #0c1825;
+    color: white;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.create-account:hover{
+    background: #10243b;
+}
+.move{
+    margin-left: 200px;
+}
+.border-nav{
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.hero{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 8%;
+    gap: 60px;
+    background: white;
+}
+.hero-text{
+    flex: 1;
+}
+.hero-text h1{
+    font-size: 75px;
+    line-height: 1.1;
+    color: #0c1825;
+    font-weight: bold;
+    max-width: 700px;
+}
+.hero-content p{
+    font-size: 20px;
+    line-height: 1.8;
+    color: #4f5665;
+    margin-bottom: 30px;
+}
+.hero-buttons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.hero-buttons button{
+    padding: 16px 28px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.iphone-btn{
+    background: #1a2dd6;
+    color: white;
+}
+.iphone-btn:hover{
+    background: #10243b;
+}
+.android-btn{
+    background: white;
+    border: 1px solid #dcdcdc;
+    color: #0c1825;
+}
+.android-btn:hover{
+    background: #f5f5f5;
+}
+@media (max-width:950px){
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-text h1{
+        font-size: 55px;
+    }
+    .hero-buttons{
+        justify-content: center;
+    }
+}
+.hero-image{
+    width: 100%;
+    padding: 0 8% 80px;
+    display: flex;
+    justify-content: center;
+}
+.hero-image img{
+    width: 80%;
+    max-width: 1200px;
+    border-radius: 35px;
+    object-fit: cover;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+.hero-image img:hover{
+    transform: scale(1.05);
+}
